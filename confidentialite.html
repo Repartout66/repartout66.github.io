@@ -16,7 +16,10 @@
 <header class="site-header">
   <div class="container header-inner">
     <a class="logo" href="index.html">Repartout<span>66</span></a>
-    <nav>
+    <button class="menu-toggle" type="button" aria-label="Ouvrir le menu" aria-expanded="false" aria-controls="site-nav">
+      <span></span><span></span><span></span>
+    </button>
+    <nav id="site-nav">
       <a href="index.html">Accueil</a>
       <a href="index.html#prestations">Prestations</a>
       <a href="pihole.html">Pi-Hole</a>
@@ -79,5 +82,11 @@
   </div>
 </footer>
 
+<div class="mobile-cta">
+  <a href="tel:+33604167355" class="mobile-cta-call">Appeler</a>
+  <a href="contact.html" class="mobile-cta-quote">Devis gratuit</a>
+</div>
+
+<script src="menu.js" defer></script>
 </body>
 </html>
